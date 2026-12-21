@@ -19,7 +19,7 @@ int main(int argc, char* argv[]) {
     if (argc == 2) {
         baseName = argv[1];
 
-        inputFile.open(baseName + ".ext");
+        inputFile.open(baseName + ".fs26s2");
 
         if (!inputFile.is_open()) {
             cerr << "Error: Cannot open input file." << endl;
